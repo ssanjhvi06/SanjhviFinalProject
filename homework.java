@@ -1,3 +1,15 @@
+/*
+author @SANJHVI
+COSC 111 FINAL PROJECT
+Where and how I used AI: 
+I used AI for debugging purposes and when i was stuck with my code for a whole day not knowing 
+why it was not working, i copied my homework class and pasted it in there and asked it what the
+issue was. That helped me get through my code. I also used it for menu structure ideas for my main 
+class as i did not know what to do for the menu options. But all of the reviewing and undertanding of 
+the code was done by me and i understood and wrote the codes and came up with the idea of homework
+tracker app myself.
+ */
+
 public class homework {
     //declaring attributes 
     private int id;
@@ -9,7 +21,7 @@ public class homework {
 
 
 
-    //constructors
+    //constructors to initialise the values 
     public homework(int id, String title, String course, String dueDate){
         this.id = id;
         this.title = title;
@@ -48,7 +60,7 @@ public class homework {
         this.dueDate = DueDate;
     }
 
-    //remaining methds
+    //remaining methods
     public void markComplete(){
         completed = true;
     }
@@ -57,6 +69,7 @@ public class homework {
     }
 
     //toString to declare properly
+    @Override
     public String toString(){
         return "Homework ID: " + id +
         "Title: " + title +
